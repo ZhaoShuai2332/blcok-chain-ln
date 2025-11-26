@@ -1,0 +1,50 @@
+{
+    "Success": {
+        "Mean": "0.0570200722",
+        "Variance": "0.0000330249",
+        "ConfidenceMin": "0.0569525737",
+        "ConfidenceMax": "0.0570875708"
+    },
+    "FailNoPath": {
+        "Mean": "0.8346368059",
+        "Variance": "0.0000672928",
+        "ConfidenceMin": "0.8345404545",
+        "ConfidenceMax": "0.8347331573"
+    },
+    "FailNoBalance": {
+        "Mean": "0.1052114000",
+        "Variance": "0.0000491264",
+        "ConfidenceMin": "0.1051290752",
+        "ConfidenceMax": "0.1052937249"
+    },
+    "FailOfflineNode": {
+        "Mean": "0.0000000000",
+        "Variance": "0.0000000000",
+        "ConfidenceMin": "0.0000000000",
+        "ConfidenceMax": "0.0000000000"
+    },
+    "FailTimeoutExpired": {
+        "Mean": "0.0031317218",
+        "Variance": "0.0000031382",
+        "ConfidenceMin": "0.0031109146",
+        "ConfidenceMax": "0.0031525290"
+    },
+    "Time": {
+        "Mean": "5931.4858477159",
+        "Variance": "692981.3835533458",
+        "ConfidenceMin": "5921.7082000852",
+        "ConfidenceMax": "5941.2634953465"
+    },
+    "Attempts": {
+        "Mean": "18.4052713024",
+        "Variance": "6.2681220658",
+        "ConfidenceMin": "18.3758648712",
+        "ConfidenceMax": "18.4346777335"
+    },
+    "RouteLength": {
+        "Mean": "3.6369348350",
+        "Variance": "0.0122660245",
+        "ConfidenceMin": "3.6356339902",
+        "ConfidenceMax": "3.6382356799"
+    }
+}

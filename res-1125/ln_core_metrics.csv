@@ -1,0 +1,7 @@
+Metric,Value
+Success Rate,0.05674
+FailNoPath %,0.83518
+FailNoBalance %,0.10808
+FailTimeoutExpired %,0.0
+Avg Attempts (Success),18.272823405005287
+Avg Route Length (Success),3.63200563976031
